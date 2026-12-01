@@ -1,5 +1,5 @@
 ---
-title: '*Lincoln in the Bardo* at the Met cuts daguerreotype, retains poignant cartoon'
+title: "*Lincoln in the Bardo* at the Met cuts Saunders' daguerreotype, retains his poignant cartoon"
 date: 2026-12-01
 draft: true
 tags:
