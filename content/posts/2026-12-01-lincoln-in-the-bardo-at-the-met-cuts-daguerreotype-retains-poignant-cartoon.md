@@ -1,7 +1,7 @@
 ---
 title: "*Lincoln in the Bardo* at the Met cuts Saunders' daguerreotype, retains his poignant cartoon"
 date: 2026-12-01
-draft: true
+draft: false
 tags:
   - Opera
 subtitle: George Saunders’ novel was an exhilarating hybrid of fact and fiction. The opera works despite its shying away from his documentary approach.
