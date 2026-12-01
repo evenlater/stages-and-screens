@@ -7,7 +7,7 @@ tags:
 subtitle: George Saunders’ novel was an exhilarating hybrid of fact and fiction. The opera works despite its shying away from his documentary approach.
 lede: ''
 image: /img/pasted-image-1796086808280.png
-imageFit: contain
+imageFit: cover
 imageCredit: ''
 sources: []
 ---
