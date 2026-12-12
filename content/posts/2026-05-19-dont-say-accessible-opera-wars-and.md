@@ -10,7 +10,7 @@ lede: ''
 image: /img/IMG_3305.jpeg
 imageFit: contain
 sources: []
-imagePosition: Top
+imagePosition: "top"
 original_url: https://stagesandscreens.blogspot.com/2026/05/dont-say-accessible-opera-wars-and.html
 ---
 

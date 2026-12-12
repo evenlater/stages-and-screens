@@ -36,14 +36,19 @@
   {{ if eq $paginator.PageNumber 1 }}
   {{ with $featured }}
   {{ $post := . }}
-  {{ $heroImg := partial "heroimage.html" . }}
+  {{ $home := partial "homeimage.html" . }}
+  {{ $heroImg := $home.src }}
   <article class="hero{{ if $heroImg }} has-image{{ end }}">
     <p class="hero-flag">Latest Essay</p>
     <h2 class="hero-title"><a href="{{ .Permalink }}">{{ .Title | markdownify }}</a></h2>
     {{ with $heroImg }}
     {{/* The title link and "Continue Reading" already give keyboard and
          screen-reader users a way in, so the image link is click-only. */}}
-    <div class="hero-img"><a href="{{ $post.Permalink }}" tabindex="-1" aria-hidden="true"><img src="{{ . | relURL }}" alt="" style="object-position: {{ $post.Params.imagePosition | default "center" }};"></a></div>
+    {{/* Over 900px wide the <source> swaps in the homepage image (if the
+         post has one); phones always get the regular cover image. The
+         positions ride along as CSS variables so each image keeps its own
+         crop -- main.css picks the right one per screen width. */}}
+    <div class="hero-img{{ if and $home.home (eq $home.fit "contain") }} contain{{ end }}"><a href="{{ $post.Permalink }}" tabindex="-1" aria-hidden="true"><picture>{{ with $home.home }}<source media="(min-width: 901px)" srcset="{{ . | relURL }}">{{ end }}<img src="{{ . | relURL }}" alt="" style="--pos: {{ $home.position }};{{ if $home.home }} --pos-home: {{ $home.homePos }};{{ end }}"></picture></a></div>
     {{ end }}
     <div class="hero-rest">
       {{ with .Params.subtitle }}<p class="hero-sub">{{ . }}</p>{{ end }}

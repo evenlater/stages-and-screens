@@ -234,6 +234,16 @@ nav a.active { color: var(--paper); }
 }
 .hero-img img { transition: transform 0.6s; }
 .hero-img a:hover img { transform: scale(1.025); }
+.hero-img picture { display: contents; }
+.hero-img img { object-position: var(--pos, center); }
+
+/* Homepage image (homeImage) -- wide screens only. Phones keep the
+   regular cover image and its position. homeImageFit: contain shows
+   the whole homepage image, letterboxed, instead of cropping it. */
+@media (min-width: 901px) {
+  .hero-img img { object-position: var(--pos-home, var(--pos, center)); }
+  .hero-img.contain img { object-fit: contain; }
+}
 .hero-title a {
   color: inherit;
   text-decoration: none;
@@ -923,8 +933,21 @@ footer span { color: var(--gold-dim); }
   inset: 0;
   opacity: 0;
   background-size: cover;
-  background-position: center;
+  background-image: var(--img);
+  background-position: var(--pos, center);
   transition: opacity 0.35s ease;
+}
+
+/* Homepage image (homeImage) -- wide screens only; see .hero-img. */
+@media (min-width: 901px) {
+  .pc-img {
+    background-image: var(--img-home, var(--img));
+    background-position: var(--pos-home, var(--pos, center));
+  }
+  .pc-img.contain {
+    background-size: contain;
+    background-repeat: no-repeat;
+  }
 }
 
 .pc-img::after {

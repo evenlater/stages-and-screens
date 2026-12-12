@@ -59,14 +59,45 @@ collections:
         required: false
         hint: 'Leave blank to auto-generate the excerpt from the body as usual.'
 
-      - { label: Cover Image, name: image, widget: image, required: false }
+      - label: Cover Image
+        name: image
+        widget: image
+        required: false
+        hint: 'Shown at the top of the review page, and used for social previews. Also used on the homepage unless a Homepage Image is set below.'
 
       - label: Image Fit
         name: imageFit
         widget: select
         options: ["cover", "contain"]
         required: false
-        hint: "Leave blank for the normal cropped look. Use contain for images that should not be cropped."
+        hint: "Review page only. Leave blank for the normal cropped look. Use contain for images that should not be cropped."
+
+      - label: Image Position
+        name: imagePosition
+        widget: select
+        options: ["center", "top", "bottom", "left", "right"]
+        required: false
+        hint: "Which part of the cover image to keep when it is cropped (e.g. top keeps faces at the top in view). Leave blank for center."
+
+      - label: Homepage Image (optional)
+        name: homeImage
+        widget: image
+        required: false
+        hint: 'A different image for the homepage (the Latest Essay spot and the essay squares). Useful when the cover is wide and the homepage needs something taller. Leave blank to use the Cover Image there too.'
+
+      - label: Homepage Image Fit
+        name: homeImageFit
+        widget: select
+        options: ["cover", "contain"]
+        required: false
+        hint: "Only used with a Homepage Image. Leave blank for the normal cropped look; contain shows the whole image."
+
+      - label: Homepage Image Position
+        name: homeImagePosition
+        widget: select
+        options: ["center", "top", "bottom", "left", "right"]
+        required: false
+        hint: "Only used with a Homepage Image. Which part to keep when it is cropped. Leave blank for center."
 
       - label: Image Credit
         name: imageCredit
