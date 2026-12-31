@@ -1,9 +1,10 @@
 ---
 title: "My Top Books Read Cover to Cover in 2026"
-subtitle: "I read a book a week from cover to cover this year, including books I did not finish. I rank them here."
+subtitle: "I read a book a week from cover to cover this year. I rank them here."
 date: 2026-10-30
 draft: false
 image: "/img/to-the-lighthouse-cover.png"
+imageFit: "contain"
 tags:
   - "books"
 sources:
