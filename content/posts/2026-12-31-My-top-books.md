@@ -122,8 +122,8 @@ sources: []
   </li>
   <li style="--c:#1F5C4A;--n:#EAF3EA">
     <span class="no">11</span>
-    <div><h3 class="ti">Death in Venice</h3> <span class="au">Thomas Mann</span></div>
-  </li>
+    <div><h3 class="ti">Death in Venice</h3> <span class="au">Thomas Mann</span></div>The most disturbing book on my top 50 is this classic from 1912 about a man who becomes obsessed (platonically) with a boy of 14 years of age. Michael Cunningham in his introduction to the 2004 Michael Henry Heim translation I read says that he has always in the past read the story as a cautionary tale: “I’d always thought that Mann was telling us, in part … that if we aren’t careful, we, too could end up dying alone on a beach, our love unrequited, wearing too much jewelry, our hair unnaturally black.” The new translation, he said, reads a little more heroically: “We all fade, we’re all going to the same place, and so we might as well go down in a blaze of love, however we may degrade ourselves in the process, however ill-advised our taste in clothes and makeup.” I did not really pick up on any heroism, nor did I feel the book was celebrating its protagonist’s crush. But the book did feel admirably complex, refusing to make either pure villain or pure hero of its foppish protagonist. The novella is a masterwork of discretion and balance.
+</li>
   <li style="--c:#E2A3AE;--n:#3B0F22">
     <span class="no">12</span>
     <div><h3 class="ti">The City and the Pillar</h3> <span class="au">Gore Vidal</span></div>
