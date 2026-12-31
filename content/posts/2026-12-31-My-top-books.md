@@ -127,8 +127,9 @@ sources: []
 </li>
   <li style="--c:#E2A3AE;--n:#3B0F22">
     <span class="no">12</span>
-    <div><h3 class="ti">The City and the Pillar</h3> <span class="au">Gore Vidal</span></div>
-  </li>
+    <div><h3 class="ti">The City and the Pillar</h3> <span class="au">Gore Vidal</span></div>&#60;p>
+From my essay on Proust and the Gay Canon: “Gore Vidal’s The City and the Pillar [is] a key gay-themed novel that was shocking and advanced for its era … I had been expecting a somewhat butch gay romance between athletic men, which is what I’d heard about it. Vidal himself had pointed out such a story was unprecedented. ‘Until then, American novels of ‘inversion’ dealt with transvestites or with lonely bookish boys who married unhappily and pined for Marines. I broke that mold.’ What surprised me was that like Proust the book painted a sweeping portrait of gay life in multiple scenes and communities of the American 1940s, including Hollywood’s closeted gay scene. Running through the whole book, however, was the lead character’s ambivalence about gay life.” Vidal’s book was one of the most surprising and historically important novels I read this year. 
+</li>
   <li style="--c:#5E3278;--n:#F5EAFB">
     <span class="no">13</span>
     <div><h3 class="ti">Childe Harold&#39;s Pilgrimage</h3> <span class="au">Lord Byron</span></div>
