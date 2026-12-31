@@ -1,7 +1,7 @@
 ---
 title: "My Top Books Read Cover to Cover in 2026"
 subtitle: "I read a book a week from cover to cover this year. I rank them here."
-date: 2026-10-30
+date: 2026-12-30
 draft: false
 image: "/img/to-the-lighthouse-cover.png"
 imageFit: "contain"
