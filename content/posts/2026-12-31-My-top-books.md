@@ -10,7 +10,7 @@ image: /img/to-the-lighthouse-cover.png
 imageFit: contain
 imagePosition: ''
 homeImage: ''
-homeImageFit: ''
+homeImageFit: contain
 homeImagePosition: ''
 imageCredit: ''
 sources: []
