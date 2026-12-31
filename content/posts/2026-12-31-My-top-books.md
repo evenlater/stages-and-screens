@@ -1,10 +1,11 @@
 ---
 title: "My Top Books Read Cover to Cover in 2026"
-date: 2020-10-31
-draft: true
-
+subtitle: "I read a book a week from cover to cover this year, including books I did not finish. I rank them here."
+date: 2026-10-31
+draft: false
+image: "/img/to-the-lighthouse-cover.png"
 tags:
-  - Theater
+  - "books"
 sources:
 ---
 
