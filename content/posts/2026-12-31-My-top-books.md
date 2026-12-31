@@ -118,7 +118,7 @@ sources: []
     <span class="no">10</span>
     <div><h3 class="ti">The Biographer&#39;s Tale</h3> <span class="au">A.S. Byatt</span></div>
     <span class="prize">Most Intellectual Fun Had From a Flawed Novel</span>
-    <div class="say"><p>My high placement of &#34;The Biographer&#39;s Tale&#34; may surprise some familiar with this largely forgotten 2000 novel. It is widely considered to be too heady, not hearty enough. And in fact the book dumps large amounts of uncontextualized intellectualisms on its readers without even telling them what&#39;s going on, for pages at a time. But having figured out that it&#39;s OK to sneak ahead on occasion, that didn&#39;t bother me. The book tells the story of a biographer who wants to write a biography of a biographer, who himself is writing about three historical figures, Carl Linnaeus, Francis Galton and Henrik Ibsen. Right up my alley. It revived a long dormant interest in Ibsen, and I ended up reading the last three plays I needed to have read the complete Ibsen canon. (See the later on this list.) I also saw an Ibsen play and an Ibsen movie, and wrote an Ibsen essay for this site that explored an issue &#34;The Biographer&#39;s Tale&#34; brings up: his antisocial nature. The book&#39;s narrator, meanwhile, for all that&#39;s been said otherwise, seemed to me to have an engaging tale in his own right. If you think this book might be for you, don&#39;t trust the reviews; find out for yourself. I was pleasantly surprised.</p></div>
+    <div class="say"><p>My high placement of &#34;The Biographer&#39;s Tale&#34; may surprise some familiar with this largely forgotten 2000 novel. It is widely considered to be too heady, not hearty enough. And in fact the book dumps large amounts of uncontextualized intellectualisms on its readers without even telling them what&#39;s going on, for pages at a time. But having figured out that it&#39;s OK to sneak ahead on occasion, that didn&#39;t bother me. The book tells the story of a biographer who wants to write a biography of a biographer, who himself is writing about three historical figures, Carl Linnaeus, Francis Galton and Henrik Ibsen. Right up my alley. It revived a long dormant interest in Ibsen, and I ended up reading the last three plays I needed to have read the complete Ibsen canon. (See later on this list.) I also saw an Ibsen play and an Ibsen movie, and wrote an Ibsen essay for this site that explored an issue &#34;The Biographer&#39;s Tale&#34; brings up: his antisocial nature. The book&#39;s narrator, meanwhile, for all that&#39;s been said otherwise, seemed to me to have an engaging tale in his own right. If you think this book might be for you, don&#39;t trust the reviews; find out for yourself. I was pleasantly surprised.</p></div>
   </li>
   <li style="--c:#1F5C4A;--n:#EAF3EA">
     <span class="no">11</span>
@@ -246,7 +246,7 @@ sources: []
   </li>
   <li style="--c:#1F5C4A;--n:#EAF3EA">
     <span class="no">42</span>
-    <div><h3 class="ti">Pillars of the Community by Henrik Ibsen (2015-05-29)</h3> <span class="au">Henrik Ibsen</span></div>
+    <div><h3 class="ti">Pillars of the Community by Henrik Ibsen</h3> <span class="au">Henrik Ibsen</span></div>
   </li>
   <li style="--c:#E2A3AE;--n:#3B0F22">
     <span class="no">43</span>
@@ -270,7 +270,7 @@ sources: []
   </li>
   <li style="--c:#D9C49A;--n:#33241A">
     <span class="no">48</span>
-    <div><h3 class="ti">Mr. Disraeli&#39;s readers: letters written to Benjamin Disraeli and his wife by nineteenth-century readers of ¦Sybil; or The two nations¦; edited with an introduct</h3> <span class="au">Sheila M Smith</span></div>
+    <div><h3 class="ti">Mr. Disraeli&#39;s Readers</h3> <span class="au">Sheila M Smith</span></div>
   </li>
   <li style="--c:#8E2438;--n:#FCEBDF">
     <span class="no">49</span>
