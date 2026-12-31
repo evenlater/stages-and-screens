@@ -1,13 +1,19 @@
 ---
-title: "My Top Books Read Cover to Cover in 2026"
-subtitle: "I read a book a week from cover to cover this year. I rank them here."
+title: My Top Books Read Cover to Cover in 2026
 date: 2026-12-30
 draft: false
-image: "/img/to-the-lighthouse-cover.png"
-imageFit: "contain"
 tags:
-  - "books"
-sources:
+  - books
+subtitle: I read a book a week from cover to cover this year. I rank them here.
+lede: ''
+image: /img/to-the-lighthouse-cover.png
+imageFit: contain
+imagePosition: ''
+homeImage: ''
+homeImageFit: ''
+homeImagePosition: ''
+imageCredit: ''
+sources: []
 ---
 
 <style>
@@ -219,7 +225,7 @@ sources:
   </li>
   <li style="--c:#5E3278;--n:#F5EAFB">
     <span class="no">37</span>
-    <div><h3 class="ti">Remembrance of Things Past</h3> <span class="au">Marcel Proust</span></div>
+    <div><h3 class="ti">Remembrance of Things Past</h3> <span class="au">Harold Pinter</span></div>
   </li>
   <li style="--c:#A5C9E0;--n:#10263A">
     <span class="no">38</span>
