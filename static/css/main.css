@@ -1192,3 +1192,26 @@ footer span { color: var(--gold-dim); }
   .mr-item + .mr-item .mr-link { padding: 1.1rem 0; }
   .mr-rank { font-size: 2rem; }
 }
+
+/* ── PRINTING A RANKED LIST ──
+   Lists made at septimuscarr.com/shelf/yours ask the printer to keep
+   their page color, which on this site is black. On paper they go on
+   white like every other article, in the same column, keeping the
+   type, the numbered squares and the gold. On screen nothing changes. */
+@media print {
+  .post-body .ranked {
+    --page: #fff !important;
+    --ink: #24201a !important;
+    --accent: #73602b !important;
+    --rule: #d3ccbe !important;
+    --soft: #8a8272 !important;
+  }
+  .post-body .ranked .in { padding: 0; }
+  .post-body .ranked .edge::before { height: 0; }
+  .post-body .ranked li { break-inside: auto; }
+  .post-body .ranked .no,
+  .post-body .ranked .ti,
+  .post-body .ranked .prize { break-inside: avoid; }
+  .post-body .ranked .say { break-before: avoid; }
+  .post-body .ranked p { orphans: 3; widows: 3; }
+}
