@@ -16,7 +16,6 @@ homeImagePosition: ''
 imageCredit: ''
 sources: []
 ---
-
 <style>
 .ranked{color:var(--ink);background:var(--page);font-size:19px;line-height:1.5;font-family:inherit;text-align:left;-webkit-text-size-adjust:100%}
 .ranked *{box-sizing:border-box;min-width:0}
@@ -127,16 +126,19 @@ sources: []
 </li>
   <li style="--c:#E2A3AE;--n:#3B0F22">
     <span class="no">12</span>
-    <div><h3 class="ti">The City and the Pillar</h3> <span class="au">Gore Vidal</span></div>&#60;p>
-From my essay on Proust and the Gay Canon: “Gore Vidal’s The City and the Pillar [is] a key gay-themed novel that was shocking and advanced for its era … I had been expecting a somewhat butch gay romance between athletic men, which is what I’d heard about it. Vidal himself had pointed out such a story was unprecedented. ‘Until then, American novels of ‘inversion’ dealt with transvestites or with lonely bookish boys who married unhappily and pined for Marines. I broke that mold.’ What surprised me was that like Proust the book painted a sweeping portrait of gay life in multiple scenes and communities of the American 1940s, including Hollywood’s closeted gay scene. Running through the whole book, however, was the lead character’s ambivalence about gay life.” Vidal’s book was one of the most surprising and historically important novels I read this year. 
+    <div><h3 class="ti">The City and the Pillar</h3> <span class="au">Gore Vidal</span></div>
+	<div class="say"><p>From my essay on Proust and the Gay Canon: “Gore Vidal’s The City and the Pillar [is] a key gay-themed novel that was shocking and advanced for its era … I had been expecting a somewhat butch gay romance between athletic men, which is what I’d heard about it. Vidal himself had pointed out such a story was unprecedented. ‘Until then, American novels of ‘inversion’ dealt with transvestites or with lonely bookish boys who married unhappily and pined for Marines. I broke that mold.’ What surprised me was that like Proust the book painted a sweeping portrait of gay life in multiple scenes and communities of the American 1940s, including Hollywood’s closeted gay scene. Running through the whole book, however, was the lead character’s ambivalence about gay life.” Vidal’s book was one of the most surprising and historically important novels I read this year.</p></div>
 </li>
   <li style="--c:#5E3278;--n:#F5EAFB">
     <span class="no">13</span>
     <div><h3 class="ti">Childe Harold&#39;s Pilgrimage</h3> <span class="au">Lord Byron</span></div>
+	<div class="say"><p>One of the greatest pleasures in writing Ideational Evolution this year came as I began the year preparing to write about Benjamin Disraeli’s “Venetia.” Because the novel fictionalizes the lives of Lord Byron and Percy Bysshe Shelley, it afforded me an extended dip into the poetry of and scholarship surrounding the Romantics. While I enjoyed “Don Juan” more than “Childe Harold’s Pilgrimage,” I did not quite finish the whole long, wild and hysterical epic that is the former, so I am reluctantly placing here the latter, the work that first made Byron famous in his own day rather than his greatest achievement. The poetry established his reputation and the mold of the Byronic hero: temperamental, cynical, full of rizz and bitten by ghosts of the past. In our day, the mold persists in characters like Don Draper and Brian Kinney. In Byron’s day, it was a new thing and became a phenomenon.</p></div>
   </li>
   <li style="--c:#A5C9E0;--n:#10263A">
     <span class="no">14</span>
     <div><h3 class="ti">The Early Novels of Benjamin Disraeli Vol 6: Venetia (1837)</h3> <span class="au">Benjamin Disraeli</span></div>
+	<div class="say"><p>One of the people smitten with the persona of Lord Byron was Benjamin Disraeli. When he wrote this book, the last of the novels I had yet to read by the future two-time Prime Minister of Britain, Disraeli was a struggling if well-selling novelist crushed by debt and seeking a seat in parliament as a Tory. In my essay on Venetia, which helped me score dozens of subscribers and followers on Substack with one piece of writing, I explored the ways this enchanting novel was used by its author to help set the table for a legislative career. Having worn Byron’s image literally on his ruffled sleeves, as well as his canary-colored pants and curled hair, Disraeli set himself the task simultaneously of making Byron seem less radical and himself less enamored of Byron. He centered the story on Byron’s long-lost childhood love, Mary Chaworth, who he implied could have saved him from a life of debauchery. The result is Disraeli’s most compelling early novel.</p></div> 
+
   </li>
   <li style="--c:#AD4A2A;--n:#FFF1E4">
     <span class="no">15</span>
@@ -145,42 +147,55 @@ From my essay on Proust and the Gay Canon: “Gore Vidal’s The City and the Pi
   <li style="--c:#2B6A73;--n:#EBF6F5">
     <span class="no">16</span>
     <div><h3 class="ti">The Guermantes Way</h3> <span class="au">Marcel Proust</span></div>
+	<div class="say"><p>The longest book I read all year is this volume 3 in In Search of Lost Time. Coming in at over 800 pages, this masterwork of satire of aristocratic life at the end of the Belle Époque spends most of its bulk depicting in great detail a pair of social events: the salon of Madame de Villeparisis and a dinner at the home of the Duke and Duchess de Guermantes. That feat, zooming in so spectacularly on a pair of examples of society life, earns this volume a slight edge over its predecessor. The highlight of the book comes as Baron Charlus makes moves on the unsuspecting narrator, and then throws a tantrum when the baffled teenager does not reciprocate his carefully veiled approach.</p></div>
   </li>
   <li style="--c:#D9C49A;--n:#33241A">
     <span class="no">17</span>
     <div><h3 class="ti">In the Shadow of Girls in Blossom</h3> <span class="au">Marcel Proust</span></div>
+	<div class="say"><p>In structure, no volume in In Search of Lost Time is as similar to the delights of The Swann Way. The book begins with a sequel to the section “Swann in Love” from that first volume. Here Odette, now Charles Swann’s wife, improbably moves into high society despite her background as a courtesan. This time the young narrator makes his fledgling steps toward joining society himself, as he achieves a romance with the Swanns’ daughter. The second half, like the first half of volume one, follows the narrator through his youthful memories in nonurban France. Here he meets the girl who will become his great love throughout the series, Albertine.</p></div>
   </li>
   <li style="--c:#8E2438;--n:#FCEBDF">
     <span class="no">18</span>
     <div><h3 class="ti">Julian</h3> <span class="au">Gore Vidal</span></div>
+	<div class="say"><p>Gore Vidal wrote a sort of self-portrait in this tale of the last pagan Roman emperor. Both Julian and Vidal, as I wrote in my review of the book on Ideational Evolution, longed to be philosopher kings. Vidal said “You can not be both a politician and a writer,” citing Disraeli as the one good writer who managed also to be a successful politician. But Julian was both, and Vidal was perhaps emerald with envy. From the essay: “Julian was a skilled writer who at one point even wrote a satirical pamphlet that doubled as self-parody and propaganda. The satire was a response to mockery of Julian from the citizens at Antioch, who made fun of him for wearing a beard. Philosophers wore beards; emperors did not. Julian’s sharp-tongued method of communicating with the public was unique among emperors and remains exceedingly rare among statesmen today. His sharp wit was not unlike that of Vidal, who The New York Times described as running a campaign of ‘quips’ when he ran in 1960.” Most troublingly to some of Julian’s supporters, he admitted to having lice.</p></div>  
+19 Bulwer Lytton: The Rise and Fall of a Victorian Man of Letters
+L.G. Mitchell
+
   </li>
   <li style="--c:#2F4B8F;--n:#EEF1FA">
     <span class="no">19</span>
     <div><h3 class="ti">Bulwer Lytton: The Rise and Fall of a Victorian Man of Letters</h3> <span class="au">L.G. Mitchell</span></div>
-  </li>
+    <div class="say"><p>The only modern biography of Bulwer-Lytton (who spelled his name so many different ways over the course of his life that my style, with hyphens, ends up in conflict with Mitchell’s, who goes without) is full of hilarious and delicious anecdotes about this forgotten novelist who nonetheless sold books in virtually Dickens-level numbers in his lifetime. Dickens was his friend, but his success was a continual sore spot to Bulwer, who resented it. “Dickens is going to ‘read’ in Australia this summer,” Bulwer wrote, dripping with sarcasm. “Expects to get 10,000 or 12,000 by it. I dined with him in Paris, and a very bad dinner he gave me.” “Dickens is not a great fellow,” he says elsewhere. “He wants heart and is a great humbug.” And this about the man who named one of his sons Edward Bulwer Lytton Dickens, and who changed the ending of Great Expectations, making it happier, at Bulwer’s suggestion. The stories of Bulwer’s committing his wife to an institution, and the couple’s sensational long-running feud, are just as interesting. As are the dynamics of Bulwer’s relationship with Disraeli, which I’ve written about often on Ideational Evolution. I’d keep going but I’m out of space.</p></div>  </li>
   <li style="--c:#C4A055;--n:#2A1605">
     <span class="no">20</span>
     <div><h3 class="ti">Billy Budd, Sailor</h3> <span class="au">Herman Melville</span></div>
+	<div class="say"><p>I had seen the opera but not read the book of this homoerotic tale of tragedy. I finally got around this year to listening to the great Paul Giamatti reading it on Audible. However subtly, it earns its place both in the gay canon and in what Eve Kosofsky Sedgewick called the canon of homophobic mastery, as I described in my essay on Proust and the gay canon in September. A young sailor here is undone because an older man cannot stand to see beauty and not destroy it if he can’t own it.</p></div>
   </li>
   <li style="--c:#A5C9E0;--n:#10263A">
     <span class="no">21</span>
     <div><h3 class="ti">Mr Keynes&#39; Revolution</h3> <span class="au">E.J. Barnes</span></div>
+	<div class="say"><p>This novelization of John Maynard Keynes’ intriguing life follows the biographies so closely that it is almost hard to see why it exists. I went to the novel hoping for some insight into the inner workings of Keynes’ fascinating mind, particularly in those areas where the historical record can’t reasonably climb. Why did Keynes, as exclusively and vibrantly homosexual as any gay man of his era in his young adulthood, suddenly marry a female star of the Russian ballet? How was the marriage so apparently happy, given the obstacles of his youthful passions? Did Keynes’ longtime male love really hold his hand while he took his wedding vows? EJ Barnes’ decision on the last question is apparently “no,” as she leaves the rumor out of the book. The other questions remain unanswered. Yet the story, about which I, like Barnes, once tried to write a screenplay (her screenplay turned into a pair of novels; mine into a pile of virtually nothing), is fabulous enough that Barnes’ telling is nonetheless a page-turner. It’s such a rich tale, juxtaposing economics, politics, love and gender, and the highest of historical stakes. A recommended read despite its disappointments.</p></div>
   </li>
   <li style="--c:#AD4A2A;--n:#FFF1E4">
     <span class="no">22</span>
     <div><h3 class="ti">I Am Not Sidney Poitier</h3> <span class="au">Percival Everett</span></div>
+	<div class="say"><p>Percival Everett’s picaresque comic romp introduces us to a boy named “Not Sidney,” whose mother was named Poitier. That hilarious premise ends up being the springboard for a sharp and witty story that Everett has said is about why the great Black actor was so acceptable to white audiences at a time when actors like Harry Belafonte struggled to get the kind of roles he got. Each chapter is based on a couple of Poitier movies, and in each case the ending differs from those on-screen, disappointing both us and the protagonist as does Invisible Man. It’s easy to see how a novelist this smart could go on to write James, which won the Pulitzer and seemingly all the other available book awards last year. He followed it with Serious Music, which I’ve read and which comes out in March. (Again, watch this web site for more next year.)</p></div>
+
   </li>
   <li style="--c:#2B6A73;--n:#EBF6F5">
     <span class="no">23</span>
     <div><h3 class="ti">The Great Believers</h3> <span class="au">Rebecca Makkai</span></div>
+	<div class="say"><p>As a former resident of Boystown in Chicago, I turned to The Great Believers because it seemed to offer a rare glimpse of Chicago in the AIDS crisis of the 1980s. And that it does, but with less specificity than I’d hoped. Makkai mentions, for example, the great Boystown bar Sidetrack, now the largest gay bar in the country after several expansions, but she doesn’t give us any detail on what it was like to be there before it expanded. She tells us about a Swedish restaurant, which is obviously the legendary Lakeview spot Ann Sather, but never tells us its name or anything of interest about it. The highlights came when a character walked down the block I lived nearest, naming all its cross-streets. But this Pulitzer finalist is rightly celebrated anyway for its moving depiction of a lost generation and its reverberations into the future. It alternates between storylines in 1985-86 in Chicago and 2015 in Paris. Both storylines are engaging and ultimately tearjerking.</p></div>
   </li>
   <li style="--c:#D9C49A;--n:#33241A">
     <span class="no">24</span>
     <div><h3 class="ti">Seven Guitars</h3> <span class="au">August Wilson</span></div>
+	<div class="say"><p>I revisited Seven Guitars, now playing at the Lincoln Center Off-Broadway, by reading the script. I found it and its sequel King Hedley II (which I saw staged this fall in Chicago) so compelling that I devoted a couple of weeks to constructing an interpretation of the whole series, which I published here last month. Seven Guitars is elegiac, funny, and bluesy. Telling the story of a blues musician who is trying to get back to Chicago to record a follow-up to his hit record, and the ensemble of neighbors who surround him in Pittsburgh, the play is tragic but among the most comfortable of Wilson watches.</p></div>
   </li>
   <li style="--c:#8E2438;--n:#FCEBDF">
     <span class="no">25</span>
     <div><h3 class="ti">The Triumph of Conservatism: A Reinterpretation of American History, 1900–1916</h3> <span class="au">Gabriel Kolko</span></div>
+	<div class="say"><p>I’ve read this one before, like most of the other books on the progressive era in my library, but when I picked it up to prepare for my new essay on the origin story of Woodrow Wilson, I couldn’t put it down. I ended up reading its well-documented account of the politics of the era like a summer page-turner. The book has largely been ignored by other scholars, and its provocative thesis runs counter to almost all of the other scholars who have written on the subject. The cover promises “a radically new interpretation of the Progressive Era which argues that business leaders, and not the reformers, inspired the era’s legislation regulating business.” Not the reformers? Not Theodore Roosevelt and Woodrow Wilson? The premise is challenging, and Kolko digs heavily into primary sources to show the correspondence trail that lies behind the business leaders’ engagement in the process of building the Federal Reserve, the Federal Trade Commission, and other heralded progressive policies. He does sometimes rely on the assumption that this is a bad thing, and he gives short shrift to the institution of the income tax in 1913. But the book is a great read from beginning to end.</p></div>
   </li>
   <li style="--c:#2F4B8F;--n:#EEF1FA">
     <span class="no">26</span>
