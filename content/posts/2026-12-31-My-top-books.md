@@ -143,6 +143,7 @@ sources: []
   <li style="--c:#AD4A2A;--n:#FFF1E4">
     <span class="no">15</span>
     <div><h3 class="ti">The Disraeli Myth: The Making of a Conservative Tradition</h3> <span class="au">Emily Jones</span></div>
+    <div class="say"><p>While we’re tarrying upon Disraeli, let’s note the new nonfiction book that I most enjoyed this year: Emily Jones’ excellent exploration of Disraeli’s lasting legacy in British politics. The book makes the case that Disraeli, through little fault of his own, established a myth that has been enduringly consequential. In my review of this book, I noted that her tracing of that myth to Disraeli’s important novel Sybil; or, The Two Nations leaves an interesting case to be made that Sybil is the most influential novel in all of British political history. (Uncle Tom’s Cabin may have been more consequential in the United States.)  I also showed how this comes despite the tepid nature of the politics in the novel. For her part, Jones shows better than anyone ever has the connections between Disraeli and the present day.</p></div>
   </li>
   <li style="--c:#2B6A73;--n:#EBF6F5">
     <span class="no">16</span>
