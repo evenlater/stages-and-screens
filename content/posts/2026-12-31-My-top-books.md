@@ -16,6 +16,7 @@ homeImagePosition: ''
 imageCredit: ''
 sources: []
 ---
+
 <style>
 .ranked{color:var(--ink);background:var(--page);font-size:19px;line-height:1.5;font-family:inherit;text-align:left;-webkit-text-size-adjust:100%}
 .ranked *{box-sizing:border-box;min-width:0}
@@ -194,7 +195,7 @@ sources: []
   <li style="--c:#8E2438;--n:#FCEBDF">
     <span class="no">25</span>
     <div><h3 class="ti">The Triumph of Conservatism: A Reinterpretation of American History, 1900–1916</h3> <span class="au">Gabriel Kolko</span></div>
-	<div class="say"><p>I’ve read this one before, like most of the other books on the progressive era in my library, but when I picked it up to prepare for my new essay on the origin story of Woodrow Wilson, I couldn’t put it down. I ended up reading its well-documented account of the politics of the era like a summer page-turner. The book has largely been ignored by other scholars, and its provocative thesis runs counter to almost all of the other scholars who have written on the subject. The cover promises “a radically new interpretation of the Progressive Era which argues that business leaders, and not the reformers, inspired the era’s legislation regulating business.” Not the reformers? Not Theodore Roosevelt and Woodrow Wilson? The premise is challenging, and Kolko digs heavily into primary sources to show the correspondence trail that lies behind the business leaders’ engagement in the process of building the Federal Reserve, the Federal Trade Commission, and other heralded progressive policies. He does sometimes rely on the assumption that this is a bad thing, and he gives short shrift to the institution of the income tax in 1913. But the book is a great read from beginning to end.</p></div>
+	<div class="say"><p>I’ve read this one before, like most of the other books on the progressive era in my library, but when I picked it up to prepare for my new essay on the origin story of Woodrow Wilson, I couldn’t put it down. I ended up reading its well-documented account of the politics of the era like a summer page-turner. Its provocative thesis runs counter to almost all of the other scholars who have written on the subject. The cover promises “a radically new interpretation of the Progressive Era which argues that business leaders, and not the reformers, inspired the era’s legislation regulating business.” Not the reformers? Not Theodore Roosevelt and Woodrow Wilson? The premise is challenging, and Kolko digs heavily into primary sources to show the correspondence trail that lies behind the business leaders’ engagement in the process of building the Federal Reserve, the Federal Trade Commission, and other heralded progressive policies. He does sometimes rely on the assumption that this is a bad thing, and he gives short shrift to the institution of the income tax in 1913. But the book is a great read from beginning to end.</p></div>
   </li>
   <li style="--c:#2F4B8F;--n:#EEF1FA">
     <span class="no">26</span>
